@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "979828753818",
+    "restype": "watchface",
+    "name": "HAN待机时钟动态版",
+    "description": "HAN待机时钟·动态版（Redmi Watch 6）\n\n横屏大字数字表盘，纯黑底 + 玻璃叠字质感。分钟变化时数字上下滚动并带缓缓回弹（约 1.4 秒），上下空白区固定渐变蒙版淡入淡出，未变动的字位不动。\n\n4 套配色：晴空蓝 / 极光绿 / 落日橙 / 樱花粉（长按表盘 → 样式切换）；4 个 AOD 息屏主题，与正常显示同字号、仅降低亮度。\n\n仅适配 Redmi Watch 6（432×514，Lua 表盘）。",
+    "preview": [
+      "media/7744.png",
+      "media/7745.png",
+      "media/7747.png",
+      "media/7746.png"
+    ],
+    "icon": "media/7746.webp",
+    "cover": "media/7756.png",
+    "author": [
+      {
+        "name": "yihan15769323024",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/HAN待机时钟-RedmiWatch6-动态.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
